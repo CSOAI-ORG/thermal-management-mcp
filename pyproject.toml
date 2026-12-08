@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermal-management-mcp"
+version = "1.0.1"
+description = "Thermal management engineering MCP server operated by MEOK AI Labs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "MEOK AI Labs", email = "nicholas@csoai.org"}]
+dependencies = ["mcp>=1.0.0"]
+
+[project.urls]
+Homepage = "https://meok.ai"
+Documentation = "https://meok.ai/docs.html"
+Repository = "https://github.com/CSOAI-ORG/thermal-management-mcp"
+
+[tool.setuptools]
+py-modules = ["server"]
